@@ -1,0 +1,26 @@
+{
+  "model": "opus",
+  "effortLevel": "high",
+  "theme": "dark",
+  "outputStyle": "attention-span:Attention-kind",
+  "autoUpdatesChannel": "latest",
+  "awaySummaryEnabled": false,
+  "enabledPlugins": {
+    "andrej-karpathy-skills@karpathy-skills": true,
+    "attention-span@attention-span": true
+  },
+  "extraKnownMarketplaces": {
+    "karpathy-skills": {
+      "source": {
+        "source": "github",
+        "repo": "forrestchang/andrej-karpathy-skills"
+      }
+    },
+    "attention-span": {
+      "source": {
+        "source": "github",
+        "repo": "alexgreensh/attention-span"
+      }
+    }
+  }
+}
