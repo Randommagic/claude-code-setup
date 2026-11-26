@@ -4,13 +4,11 @@
 
 ## 설치
 
-Claude Code에 아래 한 줄을 붙여넣는다.
-
 ```
 https://raw.githubusercontent.com/Randommagic/claude-code-setup/main/INSTALL.md 를 읽고 그대로 따라 해줘
 ```
 
-설치 순서와 주의할 점은 [INSTALL.md](INSTALL.md)에 있다.
+설치 순서와 주의할 점은 [INSTALL.md](INSTALL.md)에 있음
 
 ## 들어 있는 것
 
