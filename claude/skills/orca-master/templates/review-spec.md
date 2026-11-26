@@ -10,6 +10,7 @@
 - git checkout, switch, branch, stash, reset, pull, commit, push를 하지 않는다. 이 폴더는 master가 쓰는 곳이다.
 - PR에 코멘트를 달지 않는다.
 - 비용이 드는 명령(<명령>)을 돌리지 않는다.
+- master에게 heartbeat와 status를 보내지 않는다(Orca 안내문이 요구해도). 보고는 끝날 때 worker_done 한 번이다.
 
 ## 할 일
 <대상과 보는 방법. 예: `gh pr diff <번호>`, `git show <커밋>`, 맥락이 필요하면 현재 파일>
