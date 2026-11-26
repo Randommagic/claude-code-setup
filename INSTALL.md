@@ -1,7 +1,6 @@
 # claude-code-setup 설치 안내 (AI 에이전트용)
 
-이 문서는 사람이 아니라 설치를 맡은 AI 에이전트(Claude Code 등)가 읽고 따라 하는 문서다.
-사용자의 컴퓨터에 이 레포의 Claude Code 설정을 설치한다.
+사용자의 컴퓨터에 이 레포의 Claude Code 설정을 설치 하기 위한 문서.
 
 ## 설치할 것
 
