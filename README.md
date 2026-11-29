@@ -14,4 +14,4 @@ https://raw.githubusercontent.com/Randommagic/claude-code-setup/main/INSTALL.md 
 
 - `claude/CLAUDE.md`: 전역 작성 규칙
 - `claude/settings.json`: 모델, 출력 스타일, 플러그인 설정
-- `claude/skills/orca-master`: Orca 워커에게 작업을 맡기는 master 운영 흐름 (Orca 필요)
+- `claude/skills/orca-master`: Orca 워커에게 작업을 맡기는 master 운영 흐름 (Orca 필요, 설치할 때 Orca의 `orchestration` 스킬도 함께 설치)
